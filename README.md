@@ -9,7 +9,28 @@ Soccito is the perfect app for organizing and managing soccer leagues effortless
 
 Download Soccito today and take your soccer league management to the next level!
 
-![player home screen](PlayerHomeScreen.png)
+## Screenshots
+Pages vary between players, coaches and admins.
+
+![Screenshot_20260122_225224](https://github.com/user-attachments/assets/2d129992-1d3b-4a80-a0cc-800bd79a26fc)
+
+![Screenshot_20260122_231336](https://github.com/user-attachments/assets/b7734aa4-6e71-4a87-b243-e240fc72e9c1)
+
+![Screenshot_20260122_230803](https://github.com/user-attachments/assets/48604930-6e1a-46a3-8618-a7b0b2b75773)
+
+![Screenshot_20260122_230638](https://github.com/user-attachments/assets/9d570f1f-79de-4f97-a3c1-eb1c75655e54)
+
+![Screenshot_20260122_232405](https://github.com/user-attachments/assets/338f196b-9ebb-46cc-835e-2bd437305280)
+
+![Screenshot_20260123_003319](https://github.com/user-attachments/assets/38f4c7a2-cb17-465a-aff8-6c01812fd604)
+
+![Screenshot_20260123_003434](https://github.com/user-attachments/assets/85dafab4-ef8f-4cd1-a4ba-7ce8136bf0a2)
+
+![Screenshot_20260123_003104](https://github.com/user-attachments/assets/e5113d2e-5c6f-46e5-8bb5-ee6e9298be8a)
+
+![Screenshot_20260123_000007](https://github.com/user-attachments/assets/42cb3876-7a4a-46c6-a35c-e3957c17c016)
+
+![Screenshot_20260123_004916](https://github.com/user-attachments/assets/d01807b8-396b-4dc8-842e-6402751dde9f)
 
 ## Team members
 <ul>
