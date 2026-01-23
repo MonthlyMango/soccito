@@ -36,6 +36,8 @@ Pages vary between players, coaches and admins.
 
 ![Screenshot_20260123_004916](https://github.com/user-attachments/assets/d01807b8-396b-4dc8-842e-6402751dde9f)
 
+![Screenshot_20260122_233244](https://github.com/user-attachments/assets/b56fa41d-407b-4efd-b20c-d914fe06b0b6)
+
 ## Team members
 <ul>
   <li>Syed Murtaza Shah (mw2shah@uwaterloo.ca)</li>
