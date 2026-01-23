@@ -18,7 +18,11 @@ Pages vary between players, coaches and admins.
 
 ![Screenshot_20260122_230803](https://github.com/user-attachments/assets/48604930-6e1a-46a3-8618-a7b0b2b75773)
 
-![Screenshot_20260122_230638](https://github.com/user-attachments/assets/9d570f1f-79de-4f97-a3c1-eb1c75655e54)
+![Screenshot_20260123_005421](https://github.com/user-attachments/assets/0bbc0b1f-2299-4df3-92ae-6f3cb76433b1)
+
+![Screenshot_20260123_005429](https://github.com/user-attachments/assets/7a9a5496-d352-4501-9ca4-8f45c3f18ab8)
+
+![Screenshot_20260123_005228](https://github.com/user-attachments/assets/85102ac2-0200-4496-a56d-6e5e242acce9)
 
 ![Screenshot_20260122_232405](https://github.com/user-attachments/assets/338f196b-9ebb-46cc-835e-2bd437305280)
 
