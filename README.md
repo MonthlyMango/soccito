@@ -10,7 +10,7 @@ Soccito is the perfect app for organizing and managing soccer leagues effortless
 Download Soccito today and take your soccer league management to the next level!
 
 ## Screenshots
-Pages vary between players, coaches and admins.
+Pages vary between players, coaches and admins (such as editability, bottom bar, etc).
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2d129992-1d3b-4a80-a0cc-800bd79a26fc" width="230" />
