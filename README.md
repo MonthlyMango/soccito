@@ -24,7 +24,7 @@ Pages vary between players, coaches and admins (such as editability, bottom bar,
   <img src="https://github.com/user-attachments/assets/85dafab4-ef8f-4cd1-a4ba-7ce8136bf0a2" width="230" />
   <img src="https://github.com/user-attachments/assets/e5113d2e-5c6f-46e5-8bb5-ee6e9298be8a" width="230" />
   <img src="https://github.com/user-attachments/assets/42cb3876-7a4a-46c6-a35c-e3957c17c016" width="230" />
-  <img src="https://github.com/user-attachments/assets/d01807b8-396b-4dc8-842e-6402751dde9f" width="230" />
+  <img src="https://github.com/user-attachments/assets/5c91dc96-846b-4e0e-a96f-7d58204427dc" width="230" />
 </p>
 
 ## Team members
